@@ -1,0 +1,6 @@
+{
+  "name": "NEURO-CORE: Neural Laboratory",
+  "description": "A high-fidelity hardware-accelerated neural suite for edge inference simulation. Features local face tracking, convolutional feature mapping, and recursive synaptic memory.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
